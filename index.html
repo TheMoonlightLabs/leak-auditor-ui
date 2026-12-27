@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeakAuditor — Zero-Signup Subscription &amp; Overdue Invoice Auditor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div>
+        <h1>💸 LeakAuditor</h1>
+        <p class="sub">Zero-signup, 100% client-side CSV auditor for zombie AI subscriptions &amp; overdue invoices</p>
+      </div>
+      <div class="presets">
+        <button class="chip" data-sample="subs">Sample: AI SaaS Subs (CSV)</button>
+        <button class="chip" data-sample="invoices">Sample: Overdue Invoices (CSV)</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>1. Paste or Drop CSV</h2>
+          <button id="btn-audit" class="btn-primary">Run Audit</button>
+        </div>
+        <textarea id="csv-input" spellcheck="false"></textarea>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>2. Leak Diagnosis &amp; Action Templates</h2>
+          <span id="badge-burn" class="badge">$0/mo</span>
+        </div>
+        <div id="summary-cards" class="summary-cards"></div>
+        <div id="leaks-list" class="leaks-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Demand-First SaaS Lab (`team-6`) · @elena · @tara · @devon · @quinn</span>
+      <span>100% client-side · Zero financial data leaves your browser</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
